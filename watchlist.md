@@ -81,6 +81,9 @@
 | ✅ @quantlabs | 個人/実務 | AI multi-agent quant platform / HFT C++ gen / MCP trading (2026-11-22追加) |
 | ✅ @0xsh1r0n | 個人/研究者 | residual alpha / PCA factor isolation / quant workflow (2026-11-22追加) |
 | ✅ @tinztwins | 個人/メディア | Pythonポートフォリオ最適化・Markowitzモデル解説 (2026-11-29追加) |
+| ✅ @leptokurtic_kai | 個人/研究者 | 固定収益リサーチ・クオンツ面接アドバイス / アルタデータ・オプション (2026-12-06追加) |
+| ✅ @TheQuantClips | 個人/メディア | クオンツトレーディングクリップ / SIGリサーチャー発言 (2026-12-06追加) |
+| ✅ @EthanLinAI | 個人 | システマティックトレーディングツールキュレーション / awesome list (2026-12-06追加) |
 | (seed済み) | - | r/quant推奨スレ(2024)の7件は検証後すべて層Bへ昇格済み |
 
 ## 更新ルール(Grokが実行時に従う)
