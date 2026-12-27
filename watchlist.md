@@ -88,6 +88,8 @@
 | ✅ @quantamentalguy | 研究者 | クォンツリサーチ・LLMクラウディング分析 (2026-12-13追加) |
 | ✅ @0xKodr | 個人/研究者 | Quant Research Engineer / AI agents・RL & Decision Systems (2026-12-20追加) |
 | ✅ @jasperbellx | 個人トレーダー | prediction markets quant / HFT bot for binary options (2026-12-20追加) |
+| ✅ @QuantifiedStrat | 個人/メディア | Daily backtested rule-based strategies / Substack (2026-12-27追加) |
+| ✅ @theunorthodoxQ | 個人/研究者 | Unorthodox quant, alpha unpicking, macro HF experience (2026-12-27追加) |
 | (seed済み) | - | r/quant推奨スレ(2024)の7件は検証後すべて層Bへ昇格済み |
 
 ## 更新ルール(Grokが実行時に従う)
